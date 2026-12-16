@@ -278,7 +278,7 @@ func (parameter *HeicThumbParameter) HeicScale() error {
 				return err
 			}
 			log.Log.Debugf("Resize picture %s->%s to %d,%d", pic.ChecksumPicture, albumPicture.ChecksumPicture, pic.Width, pic.Height)
-			fmt.Printf("Resize picture %s->%s to %d,%d\n", pic.ChecksumPicture, albumPicture.ChecksumPicture, pic.Width, pic.Height)
+			fmt.Printf("Resize picture to %s from %s to %d,%d\n", pic.ChecksumPicture, albumPicture.ChecksumPicture, pic.Width, pic.Height)
 			if parameter.Commit {
 				// Store picture
 				connSource.WritePictureTransaction(id, pic)
