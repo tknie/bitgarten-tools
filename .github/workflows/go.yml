@@ -19,12 +19,12 @@ jobs:
     - name: Install libpam dev
       run: |
           sudo apt-get update
-          sudo apt-get install libpam0g-dev libde265-dev
+          sudo apt-get install -y libpam0g-dev libde265-dev
           
     - name: Set up Go
       uses: actions/setup-go@v4
       with:
-        go-version: '1.23'
+        go-version: '1.26'
 
 #    - name: Generate
 #      run: go generate .
